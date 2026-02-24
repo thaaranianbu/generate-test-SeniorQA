@@ -1,0 +1,16 @@
+{
+  "titleTestData": "Mr",
+  "genderTestData": "Male",
+  "dob": "15/02/1990",
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "thaaranianbu@gmail.com",
+  "mobile": "1234567890",
+  "continueButtonText": "Continue",
+  "invalidEmails": [
+    "plainaddress",
+    "john.doe@",
+    "john.doe@gmail",
+    "john.doe@@gmail.com"
+  ]
+}

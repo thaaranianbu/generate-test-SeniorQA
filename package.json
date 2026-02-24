@@ -1,0 +1,22 @@
+{
+  "name": "generate-test-senior-qa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:ci": "playwright test --reporter=html",
+    "test:run-and-open": "playwright test && npx playwright show-report --port=9324",
+    "report:serve": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.1",
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.10.13"
+  }
+}
