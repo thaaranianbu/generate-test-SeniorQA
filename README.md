@@ -43,8 +43,7 @@ Feel free to replace the placeholder test in `tests/example.spec.ts` with your o
 
 ## How to Submit
 You can either:
-1. Submit via Github at a public URL which we can access
-2. Or just send back a compressed ZIP file of the completed work (without node_modules if possible!)
+1. Pushed the files in GitHub separately and included the folder as a zip file
 
 **Spend NO MORE THAN 1 HOUR on this task** - don't worry if you don't hit all the requirements perfectly, this is to simply show you have some understanding of automated tests. 
 
